@@ -1,4 +1,4 @@
-<h1>Welcome</h1>
+<h1>QuickBlaze Wiki</h1>
 
 <p>
   <img alt="Version" src="https://img.shields.io/badge/version-v1.0.5_Stable-blue.svg?cacheSeconds=2592000" />
