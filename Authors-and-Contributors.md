@@ -1,5 +1,3 @@
-## Authors and Contributors
-
 👤 **axtonprice** - Main Author
 
 * Discord: https://discord.gg/dP3MuBATGc
