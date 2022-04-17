@@ -1,4 +1,3 @@
-## Configuration
 Example configuration layout of `Database.env`:
 ```json
 {
