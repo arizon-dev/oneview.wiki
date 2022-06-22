@@ -1,4 +1,4 @@
-Example configuration layout of `Database.env`:
+Example configuration layout of `Modules/Database.env`:
 ```json
 {
     "HOSTNAME": "mysql.example.com",
@@ -7,3 +7,12 @@ Example configuration layout of `Database.env`:
     "DATABASE": "quickblaze_db"
 }
 ```
+Example configuration of `.config`:
+```json
+{ 
+  "STORAGE_METHOD": "mysql",
+  "LANGUAGE": "en",
+  "INSTALLATION_PATH": "https://your-site.dev/quickblaze-encrypt"
+}
+```
+⚠️ *Do not include a trailing slash for the installation path!*
